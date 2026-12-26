@@ -15,7 +15,7 @@ FROM eclipse-temurin:21-jre-alpine
 WORKDIR /app
 
 # Копируем только собранный JAR-файл из build-stage
-COPY --from=build /app/target/*.jar weather-service.jar
+COPY --from=build /app/target/java_second-1.0-SNAPSHOT.jar weather-service.jar
 
 # Указываем порт
 EXPOSE 8080

@@ -94,3 +94,10 @@ mvn test
 * Расчет средней температуры при частичной выборке по параметру `limit` (например, `3` суток из `5`).
 * Корректная обработка ситуации, когда запрошенный `limit` превышает количество дней в ответе сервера.
 * Выброс исключений при некорректном параметре `limit <= 0`, отсутствии поля `fact.temp` или невалидном JSON.
+
+
+## Запуск образа
+   ```bash
+   docker pull --platform linux/amd64 ghcr.io/imiafamilianet/java-weather-app:latest
+   docker run -d --platform linux/amd64 -p 8080:8080 --name weather-app ghcr.io/imiafamilianet/java-weather-app:latest
+   ```
